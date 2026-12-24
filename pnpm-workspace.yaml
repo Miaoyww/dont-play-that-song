@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - '@nonsplayer/plugin-sdk@3.1.0'
