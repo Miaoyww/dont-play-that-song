@@ -2,7 +2,9 @@
   "id": "dont-play-that-song",
   "name": "千万不要放那首歌",
   "description": "人, 你可以播放Shed A Light(bushi)",
-  "version": "2.0.0",
+  "version": "2.0.1",
+  "authors": [{ "name": "Miaoyww", "link": "https://github.com/Miaoyww" }],
+  "repository": "https://github.com/Miaoyww/dont-play-that-song",
   "frontend": "ui.mjs",
   "permissions": ["player:read", "ui", "window:manage"],
   "engines": {

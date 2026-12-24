@@ -10,7 +10,7 @@ const sdkPkg = createRequire(import.meta.url)('@nonsplayer/plugin-sdk/package.js
 const lock = await read('../pnpm-lock.yaml')
 
 test('manifest requires plugin API 3 and keeps local-only networking defaults', () => {
-  assert.equal(manifest.version, '2.0.0')
+  assert.equal(manifest.version, '2.0.1')
   assert.equal(pkg.version, manifest.version)
   assert.equal(manifest.engines.pluginApi, '^3.0.0')
   assert.equal(manifest.engines.uiApi, '^3.0.0')
