@@ -8,7 +8,7 @@
   "frontend": "ui.mjs",
   "permissions": ["player:read", "ui", "window:manage"],
   "engines": {
-    "app": "^1.0.0",
+    "app": "^2.0.0",
     "pluginApi": "^3.0.0",
     "uiApi": "^3.0.0"
   },
